@@ -1,0 +1,29 @@
+{
+  "_not": "Istege bagli. Yollari kendi kurulumuna gore duzelt; bu ikisi bu oturumda calistirilarak dogrulanmadi.",
+  "mcpServers": {
+    "aseprite": {
+      "command": "C:/Users/Fener/AppData/Local/Microsoft/WinGet/Links/uv.exe",
+      "args": [
+        "--directory",
+        "C:/Users/Fener/Documents/Projelerim/Oyunlarim/GameDev_Studio/MCP_Setup/aseprite-mcp",
+        "run",
+        "-m",
+        "aseprite_mcp"
+      ]
+    },
+    "github": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "-e",
+        "GITHUB_PERSONAL_ACCESS_TOKEN",
+        "ghcr.io/github/github-mcp-server"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "BURAYA_KENDI_TOKENINI_SEN_YAZ"
+      }
+    }
+  }
+}
