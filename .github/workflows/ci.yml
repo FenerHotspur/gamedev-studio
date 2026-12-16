@@ -1,0 +1,8 @@
+name: CI
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: for f in $(git ls-files "*.json"); do python3 -m json.tool "$f" > /dev/null || exit 1; done
